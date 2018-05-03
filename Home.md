@@ -37,6 +37,8 @@ For example:
 
 `playful execute`
 
+To exit the application, press 'q'.
+
 
 # Overview of files
 
