@@ -1,4 +1,4 @@
-Playful is a software for robotic bevahior design. See : [playful.is.tuebingen.mpg.de](playful.is.tuebingen.mpg.de)
+Playful is a software for robotic bevahior design. See : [playful.is.tuebingen.mpg.de/](http://playful.is.tuebingen.mpg.de)
 
 This repository shows examples of ROS turtlesim applications developed using Playful.
 It is mostly here to present an example of interfacing between ROS and Playful.
