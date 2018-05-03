@@ -11,7 +11,7 @@ It is mostly here to present an example of interfacing between ROS and Playful.
 
 * Ubuntu 64bits with ROS installed (any relatively recent version)
 * ROS turtlesim packages installed
-* Playful downloaded and in the $PATH
+* Playful downloaded and in the $PATH (see [tutorial](https://github.com/vincentberenz/playful_tutorial/wiki))
 * Decent understanding of Python, ROS and Playful.
 
 Turtlesim packages can typically be installed via (replace "kinetic" by the ros distro you use):
