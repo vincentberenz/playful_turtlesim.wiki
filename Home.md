@@ -1,3 +1,5 @@
+![playful](http://playful.is.tuebingen.mpg.de/export/playful_logo.png)
+
 Playful is a software for robotic bevahior design. See : [playful.is.tuebingen.mpg.de/](http://playful.is.tuebingen.mpg.de)
 
 This repository shows examples of ROS turtlesim applications developed using Playful.
@@ -39,6 +41,9 @@ For example:
 
 To exit the application, press 'q'.
 
+![turtlesim](http://playful.is.tuebingen.mpg.de/export/turtlesim.png)
+
+![playful terminal](http://playful.is.tuebingen.mpg.de/export/playful_turtlesim.png)
 
 # Overview of files
 
