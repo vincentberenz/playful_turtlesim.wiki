@@ -22,6 +22,7 @@ To learn how to use Playful, including download, installation and tutorial, visi
 
 To get support: playful-support .at. tuebingen mpg de
 
+playful_turtlesim has been tested on Ubuntu 14.04 running ROS indigo, and on Ubuntu 16.04 running ROS kinetic. Thanks for letting us know your result on other distros.
 
 # How to run an example
 
