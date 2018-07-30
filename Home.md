@@ -1,4 +1,4 @@
-![playful](http://playful.is.tuebingen.mpg.de/export/playful_logo.png)
+![playful](http://vincentberenz.is.tuebingen.mpg.de/export/playful_logo.png)
 
 Playful is a software for robotic bevahior design. See : [playful.is.tuebingen.mpg.de/](http://playful.is.tuebingen.mpg.de)
 
@@ -41,9 +41,9 @@ For example:
 
 To exit the application, press 'q'.
 
-![turtlesim](http://playful.is.tuebingen.mpg.de/export/turtlesim.png)
+![turtlesim](http://vincentberenz.is.tuebingen.mpg.de/export/turtlesim.png)
 
-![playful terminal](http://playful.is.tuebingen.mpg.de/export/playful_turtlesim.png)
+![playful terminal](http://vincentberenz.is.tuebingen.mpg.de/export/playful_turtlesim.png)
 
 # Overview of files
 
